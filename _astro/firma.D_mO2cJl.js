@@ -1,0 +1,1 @@
+var e={nume:`B&D`,tagline:`Atelierul de amintiri turnate`,titlu:`B&D Atelierul de Amintiri Turnate`,proprietar:`Dan Filip`,telefon:`+40 748 355 700`,telefonLink:`+40748355700`,whatsapp:`40748355700`,email:`Dan.filip@gmail.com`,oras:`Iași, România`,facebook:`https://www.facebook.com/`};function t(t){return`https://wa.me/${e.whatsapp}?text=${encodeURIComponent(t)}`}export{t};
